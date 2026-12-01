@@ -1,6 +1,6 @@
 # Team Name
 ## About
-This repository is for our branching and merge conflict activity.
+My course is Computer Science, I am from 9-Sodium, and my instructor is sir Kyle
 ## Members
 - XYLER AIRONN P. ALAIR | CODER | [alairxyler14-cmd](https://github.com)
 - JIA ANGELINE UNTAL | CONTRIBUTOR | [JiaAngelineUntal](https://github.com)
